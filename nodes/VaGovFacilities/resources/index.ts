@@ -1,0 +1,1 @@
+export { facilitiesDescription } from './facilities';
