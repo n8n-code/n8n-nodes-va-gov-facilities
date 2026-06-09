@@ -55,7 +55,7 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Facilities | GET Query facilities by location or IDs, with optional filters, GET Bulk download information for all facilities, GET Retrieve a specific facility by ID, GET Bulk download of all facility IDs, GET Retrieve all VA health facilities reachable by driving within the specified time period |
+| Facilities | Get query facilities by location or ids with optional filters, Get bulk download information for all facilities, Get retrieve a specific facility by id, Get bulk download of all facility ids, Get retrieve all va health facilities reachable by driving within the specified time period |
 
 ---
 
